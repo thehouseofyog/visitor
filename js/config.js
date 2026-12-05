@@ -12,7 +12,7 @@ window.HOUSE_OF_YOG = {
   formEndpoint: "https://script.google.com/macros/s/AKfycbztcETjFBHM8d7vaktCqccdwzaJ5F-mXiRwNHebyr3XZYmSRyOPc0xwbrNXYUzZtQL4/exec",
 
   // Public contact email (used for the mailto fallback and the footer link).
-  email: "singhsmriti1591999@gmail.com",
+  email: "thehouseofyog.uk@gmail.com",
 
   // Instagram profile URL (leave empty to hide the link).
   instagram: "",
