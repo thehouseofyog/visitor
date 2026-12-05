@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The House of Yog — Rishikesh, carried to you</title>
+  <meta name="description" content="The House of Yog is a small house of healing founded in Rishikesh by Smriti Singh and Mahie Agarwal. Yoga, meditation and the yogic way of living — offered to only a handful of seekers each season." />
+  <meta property="og:title" content="The House of Yog" />
+  <meta property="og:description" content="Rishikesh, carried to you. A small house of healing — only twelve seekers each season." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#f6efe3" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=5" />
+</head>
+<body>
+
+  <!-- ─────────────────────────  THRESHOLD: one breath before entering  ───────────────────────── -->
+  <div class="threshold" id="threshold" aria-hidden="false">
+    <div class="threshold__inner">
+      <p class="threshold__lead">Before you enter,<br /><em>take one breath with us.</em></p>
+      <div class="breath" aria-hidden="true">
+        <div class="breath__ring"></div>
+        <div class="breath__core"></div>
+      </div>
+      <p class="threshold__cue" id="breathCue" aria-live="polite">Breathe in</p>
+      <div class="threshold__choices">
+        <button class="threshold__sound" id="enterSound" type="button">
+          <span class="threshold__wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+          Enter with sound
+        </button>
+        <button class="threshold__skip" id="enterBtn" type="button">Enter in silence</button>
+      </div>
+      <p class="threshold__hint">Waves, singing bowls and temple bells · best with headphones</p>
+    </div>
+  </div>
+
+  <!-- ─────────────────────────  NAV  ───────────────────────── -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__brand" aria-label="The House of Yog, back to top">
+      <span class="nav__mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40"><circle cx="20" cy="17" r="6" /><path d="M4 28 Q20 18 36 28" /><path d="M8 33 Q20 26 32 33" /></svg>
+      </span>
+      <span class="nav__name">The House of Yog</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#way">The Way</a>
+      <a href="#founders">Founders</a>
+      <a href="#circle">The Circle</a>
+      <a href="#invitation" class="nav__cta">Request an invitation</a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main id="top">
+
+    <!-- ─────────────────────────  DAWN · HERO  ───────────────────────── -->
+    <section class="hero" data-theme="dark">
+      <div class="hero__media" aria-hidden="false">
+        <img src="assets/hero-rishikesh-2400.jpg"
+             srcset="assets/hero-rishikesh-1200.jpg 1200w, assets/hero-rishikesh-2400.jpg 2400w"
+             sizes="100vw" fetchpriority="high"
+             alt="A suspension bridge over the still green waters of the Ganga in Rishikesh, with forested Himalayan foothills behind" />
+      </div>
+      <div class="hero__grade" aria-hidden="true"></div>
+      <div class="hero__mist" aria-hidden="true"><span></span><span></span><span></span></div>
+      <canvas class="hero__motes" id="motes" aria-hidden="true"></canvas>
+
+      <div class="hero__content">
+        <p class="eyebrow reveal">Est. on the banks of the Ganga · Rishikesh</p>
+        <h1 class="hero__title reveal">
+          <span class="hero__deva" aria-hidden="true">योग</span>
+          The House <em>of</em> Yog
+        </h1>
+        <p class="hero__tagline reveal">Rishikesh, carried to you.</p>
+      </div>
+
+      <p class="hero__sub reveal">A small house of healing, for the few who are ready<br class="br-desk" /> to return to themselves.</p>
+
+      <a href="#belief" class="scroll-cue" aria-label="Scroll to begin">
+        <span>Begin the day</span>
+        <i aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <!-- ─────────────────────────  MORNING · THE BELIEF  ───────────────────────── -->
+    <section class="belief" id="belief">
+      <div class="hour-mark reveal"><span>5:30 am</span> First light</div>
+      <div class="belief__text">
+        <p class="belief__line reveal">Your body keeps every story you have lived.</p>
+        <p class="belief__line reveal">The tightness in your shoulders. The weight in your chest. The breath you forgot to finish.</p>
+        <p class="belief__line belief__line--strong reveal">None of it is random. <em>It is remembered.</em></p>
+        <p class="belief__line reveal">Yoga is how the body learns to let it go, and how the soul is heard again.</p>
+      </div>
+      <aside class="sanskrit-note reveal">
+        <span class="sanskrit-note__deva">संस्कार</span>
+        <span class="sanskrit-note__roman">Saṃskāra</span>
+        <span class="sanskrit-note__def">The impressions every experience leaves upon us. Old ones are carried in the body until they are healed.</span>
+      </aside>
+    </section>
+
+    <!-- ─────────────────────────  PHOTO BAND · THE GANGA  ───────────────────────── -->
+    <figure class="band" data-theme="dark">
+      <img src="assets/ganga-temple-2000.jpg"
+           srcset="assets/ganga-temple-1100.jpg 1100w, assets/ganga-temple-2000.jpg 2000w"
+           sizes="100vw" loading="lazy"
+           alt="Evening sun on the temples and ashrams of Rishikesh, rising above the Ganga, framed by trees" />
+      <figcaption class="band__caption reveal">
+        <span class="band__deva" aria-hidden="true">गङ्गा</span>
+        <p>The Ganga at Rishikesh, <em>where The House of Yog was born.</em></p>
+      </figcaption>
+    </figure>
+
+    <!-- ─────────────────────────  KOSHAS · HEALING MOVES INWARD  ───────────────────────── -->
+    <section class="koshas" id="healing">
+      <div class="section-head reveal">
+        <p class="eyebrow">The art of healing</p>
+        <h2>Healing moves <em>from the outside in.</em></h2>
+        <p class="section-lede">The yogis of the Himalaya teach that we are made of five sheaths, the <span class="nowrap">Pañca Kośa</span>. Pain shows up in the outermost one. Its root is usually deeper. Our work is to travel inward, layer by layer, until you reach the part of you that was never wounded.</p>
+      </div>
+
+      <div class="koshas__body">
+        <div class="koshas__visual reveal" aria-hidden="true">
+          <svg viewBox="0 0 400 400" id="koshaSvg">
+            <defs>
+              <radialGradient id="soulGlow">
+                <stop offset="0" stop-color="#fff6e2" />
+                <stop offset=".6" stop-color="#f4c98a" />
+                <stop offset="1" stop-color="#e9a86a" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <circle class="kosha-ring" data-k="0" cx="200" cy="200" r="190" />
+            <circle class="kosha-ring" data-k="1" cx="200" cy="200" r="150" />
+            <circle class="kosha-ring" data-k="2" cx="200" cy="200" r="112" />
+            <circle class="kosha-ring" data-k="3" cx="200" cy="200" r="76" />
+            <circle class="kosha-ring kosha-ring--soul" data-k="4" cx="200" cy="200" r="42" />
+            <circle class="kosha-soul" cx="200" cy="200" r="40" fill="url(#soulGlow)" />
+          </svg>
+        </div>
+
+        <ol class="koshas__list" role="tablist" aria-label="The five sheaths">
+          <li><button role="tab" class="kosha-btn is-active" data-k="0" aria-selected="true"><span class="kosha-btn__n">I</span><span class="kosha-btn__name">Annamaya</span><span class="kosha-btn__en">The physical body</span></button></li>
+          <li><button role="tab" class="kosha-btn" data-k="1" aria-selected="false"><span class="kosha-btn__n">II</span><span class="kosha-btn__name">Prāṇamaya</span><span class="kosha-btn__en">The body of breath</span></button></li>
+          <li><button role="tab" class="kosha-btn" data-k="2" aria-selected="false"><span class="kosha-btn__n">III</span><span class="kosha-btn__name">Manomaya</span><span class="kosha-btn__en">The body of mind and feeling</span></button></li>
+          <li><button role="tab" class="kosha-btn" data-k="3" aria-selected="false"><span class="kosha-btn__n">IV</span><span class="kosha-btn__name">Vijñānamaya</span><span class="kosha-btn__en">The body of wisdom</span></button></li>
+          <li><button role="tab" class="kosha-btn" data-k="4" aria-selected="false"><span class="kosha-btn__n">V</span><span class="kosha-btn__name">Ānandamaya</span><span class="kosha-btn__en">The body of bliss: the soul</span></button></li>
+        </ol>
+
+        <div class="koshas__detail" id="koshaDetail" role="tabpanel" aria-live="polite">
+          <p class="koshas__where" id="koshaWhere">Where the pain is felt.</p>
+          <p class="koshas__desc" id="koshaDesc">The body you can touch. Here we meet what you came with: the stiff back, the restless sleep, the ache with no name. Asana gently opens the door.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────  MIDDAY · THE YOGIC DAY  ───────────────────────── -->
+    <section class="way" id="way">
+      <div class="section-head reveal">
+        <p class="eyebrow">The yogic way of living</p>
+        <h2>A day in Rishikesh <em>is a practice.</em></h2>
+        <p class="section-lede">Yoga is not an hour on a mat. It is <em>dinacharya</em>, a daily rhythm that follows the sun. This is the day our founders lived for years by the Ganga, and the day we help you build wherever you are.</p>
+      </div>
+
+      <div class="sunpath reveal">
+        <svg class="sunpath__arc" viewBox="0 0 1000 420" aria-hidden="true">
+          <defs>
+            <linearGradient id="arcGrad" x1="0" x2="1">
+              <stop offset="0" stop-color="#7a6f9b" />
+              <stop offset=".25" stop-color="#e7a978" />
+              <stop offset=".5" stop-color="#e8b85c" />
+              <stop offset=".8" stop-color="#d9822b" />
+              <stop offset="1" stop-color="#3b3f6e" />
+            </linearGradient>
+          </defs>
+          <path id="arcPath" d="M60,380 A440,330 0 0 1 940,380" fill="none" stroke="url(#arcGrad)" stroke-width="1.5" stroke-dasharray="2 7" stroke-linecap="round" />
+          <line x1="20" y1="380" x2="980" y2="380" class="sunpath__horizon" />
+          <g id="arcStops"></g>
+          <g id="arcSun" class="sunpath__sun">
+            <circle r="34" class="sunpath__sun-glow" />
+            <circle r="14" class="sunpath__sun-core" />
+          </g>
+        </svg>
+
+        <div class="sunpath__panel" id="dayPanel" aria-live="polite">
+          <p class="sunpath__time" id="dayTime">4:00 am</p>
+          <h3 class="sunpath__name"><span id="daySanskrit">Brahma Muhūrta</span> <em id="dayEnglish">The creator's hour</em></h3>
+          <p class="sunpath__desc" id="dayDesc">We rise before the sun, while the world is still. The mind is clearest now, and the first breath of the day is given to silence.</p>
+        </div>
+
+        <div class="sunpath__controls" role="tablist" aria-label="Moments of the yogic day" id="dayControls"></div>
+      </div>
+
+      <div class="principles">
+        <article class="principle reveal">
+          <span class="principle__deva">आहार</span>
+          <h4>Āhāra · Nourishment</h4>
+          <p>Sattvic food, simple and fresh and cooked with care. What you eat becomes your mind.</p>
+        </article>
+        <article class="principle reveal">
+          <span class="principle__deva">प्राण</span>
+          <h4>Prāṇa · Breath</h4>
+          <p>The bridge between body and mind. Change how you breathe and you change how you live.</p>
+        </article>
+        <article class="principle reveal">
+          <span class="principle__deva">ध्यान</span>
+          <h4>Dhyāna · Stillness</h4>
+          <p>Meditation is not escaping your life. It is finally sitting down inside it.</p>
+        </article>
+        <article class="principle reveal">
+          <span class="principle__deva">सेवा</span>
+          <h4>Sevā · Service</h4>
+          <p>The healed heart turns outward. A yogic life gives back more than it takes.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────  DUSK · FOUNDERS  ───────────────────────── -->
+    <section class="founders" id="founders">
+      <div class="hour-mark hour-mark--light reveal"><span>5:45 pm</span> The sun lowers over the hills</div>
+      <div class="section-head reveal">
+        <p class="eyebrow">The founders</p>
+        <h2>Two seekers. <em>One river.</em></h2>
+        <p class="section-lede">Smriti Singh and Mahie Agarwal came to Rishikesh as students. They practised and studied there, earned their certifications as yoga instructors and wellness practitioners, and stayed until the gurus who taught them asked them to teach. Today they teach the art of healing, meditation and self-knowledge to seekers and future teachers alike, trusted by the very gurus who once taught them.</p>
+      </div>
+
+      <div class="founders__grid">
+        <article class="founder reveal">
+          <div class="founder__arch">
+            <img src="assets/smriti_duotone.webp" alt="Smriti Singh, co-founder of The House of Yog" loading="lazy" onerror="this.remove()" />
+            <span class="founder__mono" aria-hidden="true">स्मृति</span>
+          </div>
+          <div class="founder__body">
+            <p class="founder__meaning"><em>Smṛti</em> means "that which is remembered"</p>
+            <h3>Smriti Singh</h3>
+            <p class="founder__role">Co-founder · Yoga instructor and wellness practitioner</p>
+            <p>Smriti teaches that the body is an archive. Old experiences settle into muscle and breath, and with patience they can be released. Her classes are slow and precise, and many students feel something old finally loosen.</p>
+            <blockquote>"You do not have to remember your pain to heal it. Your body already does."</blockquote>
+          </div>
+        </article>
+
+        <article class="founder founder--alt reveal">
+          <div class="founder__arch">
+            <img src="assets/mahie.jpg" alt="Mahie Agarwal, co-founder of The House of Yog" loading="lazy" onerror="this.remove()" />
+            <span class="founder__mono" aria-hidden="true">माही</span>
+          </div>
+          <div class="founder__body">
+            <p class="founder__meaning"><em>Mahī</em> means "the earth"</p>
+            <h3>Mahie Agarwal</h3>
+            <p class="founder__role">Co-founder · Yoga instructor and wellness practitioner</p>
+            <p>Mahie works in the quiet between thoughts. She guides meditation and the practice of knowing yourself, and helps seekers reconnect with the part of them that the noise of modern life has buried.</p>
+            <blockquote>"Everything has a meaning. Stillness is how you begin to hear it."</blockquote>
+          </div>
+        </article>
+      </div>
+
+      <p class="founders__mission reveal">Together they are bringing the living spirit of Rishikesh to the West. It is not a weekend class. It is a way of being, so you can <em>experience Rishikesh in your own way</em>, wherever you are.</p>
+    </section>
+
+    <!-- ─────────────────────────  EVENING · THE OFFERINGS  ───────────────────────── -->
+    <section class="doors" id="offerings" data-theme="dark">
+      <div class="section-head reveal">
+        <p class="eyebrow">What awaits</p>
+        <h2>Three doors. <em>Each opens inward.</em></h2>
+      </div>
+      <div class="doors__grid">
+        <article class="door reveal" tabindex="0">
+          <div class="door__frame"><span class="door__num">I</span></div>
+          <div class="door__inner">
+            <h3>Healing Journeys</h3>
+            <p class="door__kind">One-to-one · by invitation</p>
+            <p>Private work with Smriti or Mahie. Asana, breath and meditation are woven together to find and release what your body has been holding.</p>
+          </div>
+        </article>
+        <article class="door reveal" tabindex="0">
+          <div class="door__frame"><span class="door__num">II</span></div>
+          <div class="door__inner">
+            <h3>Rishikesh Immersions</h3>
+            <p class="door__kind">In India · on the Ganga</p>
+            <p>Travel with us to where it began. Wake at Brahma Muhurta, practise beside the river, stand at the evening aarti, and live the yogic day as it has been lived for centuries.</p>
+          </div>
+        </article>
+        <article class="door reveal" tabindex="0">
+          <div class="door__frame"><span class="door__num">III</span></div>
+          <div class="door__inner">
+            <h3>Circles in the West</h3>
+            <p class="door__kind">Intimate gatherings · never more than twelve</p>
+            <p>Rishikesh brought to your part of the world. A small, closed circle of seekers who practise, heal and grow together over a season.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────  NIGHT · THE CIRCLE (EXCLUSIVITY)  ───────────────────────── -->
+    <section class="circle" id="circle" data-theme="dark">
+      <canvas class="stars" id="stars" aria-hidden="true"></canvas>
+      <div class="hour-mark hour-mark--night reveal"><span>6:30 pm</span> Ganga Aarti: the lamps are lit</div>
+
+      <div class="section-head reveal">
+        <p class="eyebrow">The circle</p>
+        <h2>Twelve lamps. <em>Each season.</em></h2>
+        <p class="section-lede">We do not advertise, and we do not grow for the sake of growing. Real healing needs real attention, so each season The House of Yog opens its doors to <strong class="js-seats-total">twelve</strong> seekers. No more.</p>
+      </div>
+
+      <div class="diyas reveal" id="diyas" aria-hidden="true"></div>
+
+      <div class="availability reveal">
+        <p class="availability__season"><span class="pulse" aria-hidden="true"></span> <span class="js-season">Spring 2027 Circle</span></p>
+        <p class="availability__count"><strong class="js-seats-left">3</strong> of <span class="js-seats-total-n">12</span> places remain</p>
+        <p class="availability__wait"><span class="js-waitlist">180+</span> seekers are on the listening list</p>
+      </div>
+
+      <ol class="path">
+        <li class="reveal"><span class="path__n">01</span><h4>Share your intention</h4><p>Tell us why you have come. Every message is read by a founder, never an assistant.</p></li>
+        <li class="reveal"><span class="path__n">02</span><h4>A quiet conversation</h4><p>If our paths seem aligned, Smriti or Mahie will contact you personally for an unhurried call.</p></li>
+        <li class="reveal"><span class="path__n">03</span><h4>An invitation</h4><p>When the time is right for you, and a lamp is free, a place in the circle is offered.</p></li>
+      </ol>
+    </section>
+
+    <!-- ─────────────────────────  NIGHT · INVITATION FORM  ───────────────────────── -->
+    <section class="invitation" id="invitation" data-theme="dark">
+      <div class="invitation__wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Request an invitation</p>
+          <h2>Why have <em>you</em> come?</h2>
+          <p class="section-lede">There is no wrong answer. Choose whatever is true for you today.</p>
+        </div>
+
+        <form class="form" id="inviteForm" novalidate>
+          <fieldset class="form__intentions reveal">
+            <legend class="visually-hidden">Your reasons for visiting</legend>
+            <label class="chip"><input type="checkbox" name="intention" value="To heal my body" /><span>To heal my body</span></label>
+            <label class="chip"><input type="checkbox" name="intention" value="To quiet my mind" /><span>To quiet my mind</span></label>
+            <label class="chip"><input type="checkbox" name="intention" value="To release something from my past" /><span>To release something from my past</span></label>
+            <label class="chip"><input type="checkbox" name="intention" value="To find meaning" /><span>To find meaning</span></label>
+            <label class="chip"><input type="checkbox" name="intention" value="To live a yogic life" /><span>To live a yogic life</span></label>
+            <label class="chip"><input type="checkbox" name="intention" value="To experience Rishikesh" /><span>To experience Rishikesh</span></label>
+            <label class="chip"><input type="checkbox" name="intention" value="To learn to teach" /><span>To learn to teach</span></label>
+            <label class="chip"><input type="checkbox" name="intention" value="I am simply curious" /><span>I am simply curious</span></label>
+          </fieldset>
+          <p class="form__error" id="intentionError" role="alert"></p>
+
+          <div class="form__grid reveal">
+            <div class="field">
+              <input id="f-name" name="name" type="text" autocomplete="name" placeholder=" " required />
+              <label for="f-name">Your name</label>
+            </div>
+            <div class="field">
+              <input id="f-email" name="email" type="email" autocomplete="email" placeholder=" " required />
+              <label for="f-email">Email</label>
+            </div>
+            <div class="field">
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder=" " />
+              <label for="f-phone">Phone / WhatsApp <small>(optional)</small></label>
+            </div>
+            <div class="field">
+              <input id="f-place" name="location" type="text" autocomplete="address-level2" placeholder=" " />
+              <label for="f-place">Where in the world are you?</label>
+            </div>
+            <div class="field field--full">
+              <span class="field__legend" id="pref-label">How would you like to begin?</span>
+              <div class="radio-row" role="radiogroup" aria-labelledby="pref-label">
+                <label class="radio"><input type="radio" name="preference" value="Healing Journey (one-to-one)" checked /><span>One-to-one</span></label>
+                <label class="radio"><input type="radio" name="preference" value="Rishikesh Immersion" /><span>In Rishikesh</span></label>
+                <label class="radio"><input type="radio" name="preference" value="Circle in the West" /><span>A circle near me</span></label>
+                <label class="radio"><input type="radio" name="preference" value="Not sure yet" /><span>Not sure yet</span></label>
+              </div>
+            </div>
+            <div class="field field--full">
+              <textarea id="f-message" name="message" rows="4" placeholder=" "></textarea>
+              <label for="f-message">In your own words, what is calling you here?</label>
+            </div>
+            <!-- honeypot -->
+            <div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></label></div>
+          </div>
+
+          <div class="form__submit reveal">
+            <button type="submit" class="btn-diya" id="submitBtn">
+              <span class="btn-diya__flame" aria-hidden="true"></span>
+              <span class="btn-diya__label">Offer your intention</span>
+            </button>
+            <p class="form__note">Your words stay with Smriti and Mahie. We reply personally, usually within a few days.</p>
+          </div>
+        </form>
+
+        <div class="offered" id="offered" hidden tabindex="-1">
+          <div class="offered__river" aria-hidden="true">
+            <div class="floating-diya"><span class="floating-diya__flame"></span><span class="floating-diya__bowl"></span></div>
+          </div>
+          <h3>Your lamp has been placed on the river, <span id="offeredName">friend</span>.</h3>
+          <p>Smriti or Mahie will read your words and contact you personally. Until then, take one breath a day just for yourself.</p>
+          <p class="offered__sign">ॐ शान्ति</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" data-theme="dark">
+    <div class="footer__inner">
+      <p class="footer__brand">The House of Yog</p>
+      <p class="footer__line">Rishikesh · and wherever you are</p>
+      <p class="footer__links">
+        <a href="#" class="js-instagram" target="_blank" rel="noopener">Instagram</a>
+        <span aria-hidden="true">·</span>
+        <a href="#" class="js-email">Write to us</a>
+      </p>
+      <p class="footer__credit">Photographs via Wikimedia Commons:
+        <a href="https://commons.wikimedia.org/wiki/File:Rishikesh-Lakshman_Jhula_by_Kaustubh_Nayyar.jpg" target="_blank" rel="noopener">Kaustubh Nayyar</a>
+        (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>),
+        <a href="https://commons.wikimedia.org/wiki/File:Lakshman_Jhula_glowing_in_the_sunset,_Rishikesh.jpg" target="_blank" rel="noopener">McKay Savage</a>
+        (<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>)</p>
+      <p class="footer__small">© <span id="year"></span> The House of Yog. Founded by Smriti Singh &amp; Mahie Agarwal.</p>
+    </div>
+  </footer>
+
+  <!-- the page breathes with you -->
+  <button class="breath-dot" id="breathDot" type="button" aria-label="Pause for a breath">
+    <span class="breath-dot__orb" aria-hidden="true"></span>
+    <span class="breath-dot__label">breathe with us</span>
+  </button>
+
+  <!-- ambient sound -->
+  <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="false" aria-label="Play ambient sound">
+    <span class="sound-toggle__label" id="soundLabel">Sound</span>
+    <span class="sound-toggle__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  </button>
+
+  <script src="js/config.js?v=5"></script>
+  <script src="js/sound.js?v=5"></script>
+  <script src="js/main.js?v=5"></script>
+</body>
+</html>
